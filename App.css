@@ -1,0 +1,73 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(1rem, 5vw, 2rem);
+  text-align: center;
+}
+
+.logo {
+  height: clamp(4em, 15vw, 6em);
+  padding: clamp(1em, 3vw, 1.5em);
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #d4744baa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #e89b6faa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: clamp(1.5em, 4vw, 2em);
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+.read-the-docs {
+  color: #a68a7b;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 768px) {
+  #root {
+    padding: 1.5rem 1rem;
+  }
+
+  .logo {
+    height: 4.5em;
+    padding: 1em;
+  }
+
+  .card {
+    padding: 1.5em;
+  }
+}
+
+@media (max-width: 480px) {
+  #root {
+    padding: 1rem 0.75rem;
+  }
+
+  .logo {
+    height: 3.5em;
+    padding: 0.75em;
+  }
+}
